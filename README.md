@@ -7,6 +7,7 @@ This system runs entirely on Cloudflare Pages and Workers, using KV Storage for 
 
 ### Live Example
 - [Deeds](https://deeds.asialakay.com) — Real-world deployment showcasing the portfolio system in production.
+- [Frontend Demo](http://localhost:4173) — Snapshot of the local static build served via `node scripts/dev-server.js`.
 
 ## ⚙️ Architecture
 ```
